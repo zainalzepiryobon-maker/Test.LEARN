@@ -17,3 +17,5 @@ function rollDice(){
     diceResult.textContent = `dice: ${values.join(`, `)}`;
     diceImages.innerHTML = images.join(``);
 }
+
+// Random Comment
