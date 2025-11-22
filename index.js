@@ -18,4 +18,4 @@ function rollDice(){
     diceImages.innerHTML = images.join(``);
 }
 
-// Random Comment
+// Random Comment2
