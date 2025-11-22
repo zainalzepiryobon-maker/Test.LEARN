@@ -27,3 +27,10 @@ input{
     text-align: center;
     font-weight: bold;
 }
+#diceResult{
+    margin: 1.6px;
+}
+#diceimages img{
+    width: 150px;
+    margin: 1px;
+}
