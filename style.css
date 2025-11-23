@@ -1,36 +1,60 @@
-#container{
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    font-size: 2rem;
-    font-weight: bold;
-}
-button{
-    font-size: 1.5rem;
-    padding: 10px 15px;
-    border-radius: 10px;
-    border: none;
-    background-color: rgb(0, 255, 255);
-    color: white;
-    font-weight: bold;
-    cursor: pointer;
-}
-button:hover{
-    background-color: rgb(100, 255, 255);
-}
-button:active{
-    background-color: rgb(255, 255, 100);
+
+
+body{
+    background-color: rgb(80, 80, 80);
 }
 
-input{
-    font-size: 2rem;
+.box{
     width: 150px;
-    text-align: center;
-    font-weight: bold;
+    height: 150px;
+    margin: -50px;
+    border: 10px solid;
+    border-radius: 50px;
+    border-style: inset;
+    border-color: aqua;
+    transform: translate(100%, 70%);
 }
-#diceResult{
-    margin: 1.6px;
+
+#box1{
+    animation-name: box1anim;
+    animation-duration: 4s;
+    transform: rotateZ(-45deg) translate(55%, 105%);
 }
-#diceimages img{
-    width: 150px;
-    margin: 1px;
+
+@keyframes box1anim{
+    0%{transform: translate(500px, 1000px);}
+    50%{transform: translatex(40%) rotateZ(135deg);}
+}
+
+#box2{
+    animation-name: box2anim;
+    animation-duration: 4s;
+    transform: rotateZ(135deg) translate(-65%, -95%);
+}
+
+@keyframes box2anim{
+    0%{transform: translate(-500px, -1000px);}
+    50%{transform: translate(40%, 20%) rotateZ(-45deg);}
+}
+
+#box3{
+    animation-name: box3anim;
+    animation-duration: 4s;
+    transform: rotateZ(-45deg) translate(75%, 85%);
+}
+
+@keyframes box3anim{
+    0%{transform: translate(-500px, 1000px);}
+    50%{transform: translatex(40%) rotateZ(135deg);}
+}
+
+#box4{
+    animation-name: box4anim;
+    animation-duration: 4s;
+    transform: rotateZ(135deg) translate(-85%, -75%);
+}
+
+@keyframes box4anim{
+    0%{transform: translate(500px, -1000px);}
+    50%{transform: translate(40%, 20%) rotateZ(-45deg);}
 }
